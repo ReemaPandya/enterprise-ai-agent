@@ -1,0 +1,5 @@
+requester_id,name,role,employee_id,direct_reports
+u1001,Priya HR,hr_admin,E900,E101;E102;E103
+u2002,Sam Manager,manager,E500,E101
+u3003,Mia Johnson,employee,E103,
+u4004,Rachel Recruiter,recruiter,E901,

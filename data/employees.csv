@@ -1,0 +1,4 @@
+employee_id,name,department,manager,location,status,salary,performance_rating,personal_email,basic_monthly,hra_monthly,special_allowance_monthly,bonus_monthly,state
+E101,Ava Patel,Engineering,Sam Manager,London,Active,1200000,Exceeds Expectations,ava.patel@example.com,50000,25000,25000,0,Maharashtra
+E102,Noah Smith,Sales,Daniel Green,New York,Active,950000,Meets Expectations,noah.smith@example.com,40000,20000,19000,0,Karnataka
+E103,Mia Johnson,Finance,Priya HR,Bengaluru,On Leave,1050000,Meets Expectations,mia.johnson@example.com,45000,22000,20500,0,Karnataka
